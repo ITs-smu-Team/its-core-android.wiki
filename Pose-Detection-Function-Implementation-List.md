@@ -7,9 +7,4 @@ API : MLKit-PoseDetection
 
 * FrontEnd와 연결하여 특정버튼 클릭 시 해당 API가 사용됨
  * 특정버튼은 [운동하기] 버튼이 됨
-
-
-#### Server & DB
-AWS를 이용한 서버 구축
-* 회원정보 및 운동목록과 내용을 Reqeust & Response가 가능하도록 설정
-* MYSQL DB 사용
+* 운동이 끝난 후 서버와 연동하여 포인트 업데이트
